@@ -232,11 +232,3 @@ Possible future improvements include:
 * Stronger CSRF protection
 * Improved input validation
 * Production deployment
-
-## Author
-
-**Meron Kidane**
-
-Electrical and Computer Engineer
-
-GitHub: https://github.com/merry2121

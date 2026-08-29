@@ -1,0 +1,19 @@
+```text
+# Local configuration
+config/database.php
+
+# Environment files
+.env
+.env.*
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+```
